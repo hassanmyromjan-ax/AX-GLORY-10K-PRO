@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "fdb420b73cbe242bfcf946b4a5e095d711c891ed78e12a724b9878166a4068c8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797047977.9043927
+  },
+  "romjan": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "is_admin": false,
+    "credits": 99999995,
+    "guilds": [
+      {
+        "guild_id": "3106952276",
+        "clan_id": "3106952276",
+        "count": 4,
+        "region": "BD",
+        "at": 1797047997.4119632
+      }
+    ],
+    "created": 1797047977.9203691
+  }
+}
